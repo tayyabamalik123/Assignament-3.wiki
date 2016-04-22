@@ -115,18 +115,18 @@ a.d();
 ## QUS# 3 sbstract code
 
 
-abstract class Bike{
+abstract class Myjava{
   
-   Bike(){System.out.println("bike is created");} 
+   Myjava(){System.out.println("java is created");} 
  
    abstract void run(); 
  
-   void changeGear(){System.out.println("gear changed");} 
+   void change(){System.out.println("java changed");} 
  
  }
   
   
- class Honda extends Bike{ 
+ class web extends Myjava{ 
  
  void run(){System.out.println("running safely..");} 
  
@@ -137,11 +137,11 @@ abstract class Bike{
 
  public static void main(String args[]){
   
-  Bike obj = new Honda();
+  Myjava obj = new web();
   
   obj.run(); 
  
-  obj.changeGear();
+  obj.change();
   
  } 
  
