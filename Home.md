@@ -112,7 +112,7 @@ a.d();
 } 
 
 
-## QUS# 3 sbstract code
+## QUS# 3 abstract code
 
 
 abstract class Myjava{
