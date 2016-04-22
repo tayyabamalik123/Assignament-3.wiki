@@ -1,4 +1,4 @@
-## iterface code
+## Qus# 1 interface code
 
 
 package AC;
